@@ -1,5 +1,4 @@
-## Product Walkthrough
-    Following are the walkthrough videos of EsyTest. These will show the workflow of the web app from adding tests to viewing results
+Following are the walkthrough videos of EsyTest. These will show the workflow of the web app from adding tests to viewing results
     
 #### Project Creation + Adding App + Running Monkey Test
    The following video will show you, how to start testing your app with EsyTest.
