@@ -15,7 +15,7 @@ alt="IMAGE ALT TEXT HERE" width="500" height="315" border="10" /></a>
 alt="IMAGE ALT TEXT HERE" width="500" height="315" border="10" /></a>
 
 #### Manual Testing on Real Device
-   The following video will show you, how to test your app on live real device and then reviewing the actions along with video, analysis and logs 
+   The following video will show you, how to test your app on live real device and then review the actions along with video, analysis and logs 
    
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=nRtpTOvKrcE
 " target="_blank"><img src="http://img.youtube.com/vi/nRtpTOvKrcE/0.jpg" 
